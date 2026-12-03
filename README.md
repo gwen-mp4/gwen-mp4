@@ -9,7 +9,7 @@ I am a Computer Science student at École 42 Paris, focusing on Data Engineering
 ## 📂 Featured Projects
 
 ### [European Air Quality](https://github.com/gwen-mp4/europe-air-quality)
-**Personal project**
+**Personal project**  
 An end-to-end batch ELT pipeline for European air quality data from the European Environment Agency (EEA), with a focus on data quality, metadata integration and reliable data processing.  
 <ins>**Scope — Pipeline design, implementation and data visualization**</ins>  
 <ins>**Technologies:**</ins>  

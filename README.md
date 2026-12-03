@@ -9,7 +9,7 @@ I am a Computer Science student at École 42 Paris, focusing on Data Engineering
 ## 📂 Featured Projects
 
 ### [European Air Quality](https://github.com/gwen-mp4/europe-air-quality)
-**Personal project · Work in progress**  
+**Personal project
 An end-to-end batch ELT pipeline for European air quality data from the European Environment Agency (EEA), with a focus on data quality, metadata integration and reliable data processing.  
 <ins>**Scope — Pipeline design, implementation and data visualization**</ins>  
 <ins>**Technologies:**</ins>  
@@ -23,8 +23,6 @@ Python · uv · AWS S3 · Parquet · DuckDB · dbt · Evidence · GitHub Actions
 - dbt tests and documentation across staging, intermediate and mart models
 - Interactive station map built with Evidence
 - CI workflow with GitHub Actions
-
-*Next: Optionally, ingestion of recent unverified data (E2a) with pipeline orchestration.*
 
 ### [Cryptocurrency Paper Trading Platform](https://github.com/Frogus-ex/ft_transcendence)  
 **Group project · École 42**  
